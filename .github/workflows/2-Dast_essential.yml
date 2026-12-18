@@ -13,7 +13,7 @@ jobs:
         id: Veracode
         uses: veracode/veracode-dast-essentials-action@v1.0.2
         with:
-          VERACODE_WEBHOOK: '201a5ce0-7d8f-4098-8273-632f822c242d'
+          VERACODE_WEBHOOK: '111ba2ae-02e5-4c70-a6ad-87020eee5880'
           VERACODE_SECRET_ID: '${{ secrets.VERACODE_API_ID }}'
           VERACODE_SECRET_ID_KEY: '${{ secrets.VERACODE_API_KEY }}'
           REGION: 'us'
